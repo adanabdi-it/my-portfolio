@@ -64,7 +64,29 @@ section p {
     border-radius: 4px;
     box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
+/* Projects Section */
+.project-card {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
 
+.project-card h3 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.project-card a {
+    color: #3498db;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}
 /* Contact Links */
 #contact a {
     color: #3498db;
